@@ -4,18 +4,18 @@ void findSecMax(int arr[], int n,int *secMax)
 {
     *secMax = arr[0];
     int max = arr[0];
-for(int idx=0;idx < n;idx++)
-{  
-    if(arr[idx] > max)
-    {
-        *secMax = max;
-        max = arr[idx];
+    for(int idx=0;idx < n;idx++)
+    {  
+        if(arr[idx] > max)
+        {
+            *secMax = max;
+            max = arr[idx];
+        }
+        else if(*secMax != arr[idx] && arr[idx] < max)
+        {
+            *secMax = arr[idx];
+        }
     }
-    else if(*secMax != arr[idx] && arr[idx] < max)
-    {
-        *secMax = arr[idx];
-    }
-}
 }
 
 int main()
