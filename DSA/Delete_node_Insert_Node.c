@@ -186,5 +186,31 @@ while(temp != NULL)
 }
 printf("NULL\n");
 
+printf("\ninsert at end\n");
+newnode = (List *)malloc(sizeof(List *));
+
+if(newnode == NULL)
+    return 1;
+newnode->data = 5;
+temp = head;
+while(temp->next != NULL)
+{
+    temp = temp->next;
+}
+printf("%d",temp->data);
+temp->next = newnode;
+newnode->next = NULL;
+
+temp = head;
+
+while(temp != NULL)
+{
+    printf("%d->",temp->data);
+    temp = temp->next;
+}
+printf("NULL\n");
+
+
+
 
 }
