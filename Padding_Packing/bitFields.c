@@ -8,6 +8,16 @@ struct GPIO {
 #define GPIO_PIN0 (1 << 0)
 #define GPIO_PIN1 (1 << 1)
 
+struct {
+    unsigned bit0:1; // Uses 1 bit only , part of 4 bytes
+    unsigned bit1:1; // Uses 1 bit
+} bits;         //size of 4 bytes, compiler thinks its a full word
+
+struct {
+    unsigned char bit0 : 1;
+    unsigned char bit1 : 1;
+} bits1;
+
 //can do
 struct {
     unsigned int pin0:1;
@@ -28,8 +38,9 @@ int main()
 
      gpio.pin2 = 5;  //can store 0 or 1     binary is 101 enough t store
 
-    printf("%d",gpio.pin2);
+    printf("%d\n",gpio.pin2);
 
+    printf("%zu",sizeof(bits1));
     return 0;
 }
 
@@ -53,3 +64,7 @@ Packs multiple values into few bits
 Reduces memory usage
 
 */
+
+
+// unsigned bit0 : 1;	4	Uses a 4-byte int container.
+// unsigned char bit0 : 1;	1	Uses a 1-byte char container.

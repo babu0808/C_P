@@ -1,6 +1,6 @@
 #include <stdio.h>
-
-typedef int (*MathFunc)(int, int); 
+//A pointer named fp that points to a function taking two integers and returning a regular int
+typedef int (*MathFunc)(int, int);  //
 typedef void (*Greeting)(void);
 
 void greet(void)
@@ -12,7 +12,6 @@ int add(int a, int b) {
 }
 
 int main() {
-
 
     MathFunc fp = add;
     MathFunc fpoin = add;

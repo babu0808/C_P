@@ -1,0 +1,10 @@
+#include <stdio.h>
+typedef struct {
+    int a;
+    char b;
+}simpleStruct;
+int main()
+{
+    simpleStruct a = {.a = 10, .b = 'B'};
+return 0;
+}

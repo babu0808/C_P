@@ -9,7 +9,7 @@ Write your code in this editor and press "Run" button to compile and execute it.
 #include <string.h>
 
 int (*A)[10];   //is a pointer that can hold an array of pointers, where each pointer is pointing 
-// .//to an array of 10 integers
+//to an array of 10 integers
 //the column bounds are important, you can even put the rows as empty 
 //while declaring, but column is important as the compiler shall know 
 //till where it can run.
@@ -18,6 +18,7 @@ int (*A)[10];   //is a pointer that can hold an array of pointers, where each po
 // To point to arr[A][B], use int (*p)[B]
 // To point to arr[A][B][C], use int (*p)[B][C]
 // To point to arr[A][B][C][D], use int (*p)[B][C][D]
+////can contain n rows
 int main()
 {
    //for example
@@ -27,7 +28,8 @@ int main()
                        {1,2,3,4,5}
                         };
                         
-    A = &myArray[0];
+    // A = &myArray[0]; // is fine
+    A = myArray;
     
     for(int i=0;i<10;i++)
     {
