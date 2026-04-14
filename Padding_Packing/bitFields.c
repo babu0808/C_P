@@ -8,6 +8,11 @@ struct GPIO {
 #define GPIO_PIN0 (1 << 0)
 #define GPIO_PIN1 (1 << 1)
 
+struct example {
+    unsigned int type  : 3;  // 3 bits (values 0-7)
+    unsigned int value : 10; // 10 bits (values 0-1023)
+};
+
 struct {
     unsigned bit0:1; // Uses 1 bit only , part of 4 bytes
     unsigned bit1:1; // Uses 1 bit
