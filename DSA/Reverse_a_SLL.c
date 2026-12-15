@@ -50,7 +50,7 @@ while(curr != NULL)
 
     prev = curr;
     curr = next;
-}
+}   
 while(prev != NULL)
 {
     printf("%d\n",prev->data);
