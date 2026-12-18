@@ -12,7 +12,7 @@ void count_chars(char *str)
 }
 int main()
 {   
-    char *str = "abcdefghijklm";
+    char *str = "elephant";
     count_chars(str);
 
     return 0;

@@ -20,10 +20,10 @@ void findSecMax(int arr[], int n,int *secMax)
 
 int main()
 {
-    int arr[] = {4, 1, 9, 2, 7};
+    int arr[] = {4, 1, 9, 2, 7,1,7,7,10};
     int secMax;
 
-    findSecMax(arr, 5,&secMax);
+    findSecMax(arr, 9,&secMax);
     printf("secMax=%d\n", secMax);
 
 }

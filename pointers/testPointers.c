@@ -25,6 +25,27 @@ int main()
         if(i % 25 == 0)
             printf("\n");
     }
-  
+
+int arr[] = {10, 20, 30};
+int *ptr = arr;
+
+printf("\n\n%d\n", *ptr++);
+printf("%d\n", (*ptr)++);
+printf("%d\n", *++ptr);
+/*
+Expression	Meaning
+*ptr++	Dereference, then increment pointer
+(*ptr)++	Increment the value pointed to
+*++ptr	Increment pointer, then dereference
+++*ptr	Increment the pointed-to value, then dereference
+*/
+
+int arr1[] = {10, 20, 30, 40};
+
+    int *ptr1 = arr1;
+
+    printf("%zu\n", sizeof(arr1));
+    printf("%zu\n", sizeof(ptr1));
+  //Assuming sizeof(int) = 4 and pointer size is 8 bytes.
     return 0;
 }
