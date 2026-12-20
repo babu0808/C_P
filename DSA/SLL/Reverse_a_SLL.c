@@ -8,11 +8,19 @@ typedef struct List{
     int data;
     struct List *next;
 } List;
+void freeList(List *p) {
+    List *temp;
+    while (p != NULL) {
+        temp = p;
+        p = p->next;
+        free(temp);
+    }
+}
 int main()
 {
 List *head, *newnode, *temp;
 head = newnode = temp = NULL;
-int i = 0;
+int i = 1;
 
 while(i < 5)
 {
@@ -39,7 +47,7 @@ while(temp != NULL)
     printf("%d",temp->data);
     temp = temp->next;
 }
-
+printf("\n");
 //reversing the SLL part
 
 List *prev = 0, *curr = head, *next = 0;
@@ -56,4 +64,7 @@ while(prev != NULL)
     printf("%d\n",prev->data);
     prev = prev->next;
 }
+     freeList(head);
+
+     return 0;
 }
