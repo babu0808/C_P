@@ -1,0 +1,39 @@
+#include <iostream>
+#include <vector>
+
+int binarySearch(const std::vector<int>& arr, int target) {
+    int low = 0;
+    int high = static_cast<int>(arr.size()) - 1;
+
+    while (low <= high) {
+        int mid = low + (high - low) / 2;
+
+        if (arr[mid] == target) {
+            return mid;
+        }
+
+        if (arr[mid] < target) {
+            low = mid + 1;
+        } else {
+            high = mid - 1;
+        }
+    }
+
+    return -1;
+}
+
+int main() {
+    int n;
+    std::cin >> n;
+
+    std::vector<int> arr(n);
+    for (int& value : arr) {
+        std::cin >> value;
+    }
+
+    int target;
+    std::cin >> target;
+
+    std::cout << binarySearch(arr, target);
+    return 0;
+}
